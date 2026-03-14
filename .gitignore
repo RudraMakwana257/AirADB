@@ -1,0 +1,59 @@
+# ============================================================
+# AirADB — .gitignore
+# ============================================================
+
+# ----- Flutter / Dart -----
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/.pub-cache/
+app/.pub/
+app/build/
+app/windows/flutter/generated_plugin_registrant.cc
+app/windows/flutter/generated_plugin_registrant.h
+app/windows/flutter/generated_plugins.cmake
+app/**/*.g.dart
+app/**/*.freezed.dart
+
+# ----- Flutter build outputs -----
+app/windows/x64/runner/Release/
+app/windows/x64/runner/Debug/
+app/windows/x64/runner/Profile/
+
+# ----- IDE & Tools -----
+.idea/
+.vscode/
+*.iml
+*.iws
+
+# ----- Agentic / Internal Metadata -----
+.gemini/
+.agents/
+.agent/
+_agents/
+_agent/
+brain/
+
+# ----- OS -----
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ----- Logs -----
+*.log
+app/logs/
+
+# ----- Distribution / Build Artifacts -----
+dist/
+release/
+build/
+*.msix
+*.appx
+*.zip
+
+# ----- Secrets -----
+*.pfx
+*.p12
+*.key
+.env
+secrets.json
