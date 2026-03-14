@@ -1,0 +1,54 @@
+name: airadb
+description: "AirADB - Wireless ADB Debugging Automation Tool for Android"
+publish_to: "none"
+homepage: "https://airadb.utilityhub.site"
+repository: "https://github.com/RudraMakwana257/AirADB"
+issue_tracker: "https://github.com/RudraMakwana257/AirADB/issues"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.2
+  # Networking
+  http: ^1.2.0
+  url_launcher: ^6.2.5
+
+  # UI Enhancements
+  google_fonts: ^6.2.1
+
+  # Window Management
+  window_manager: ^0.4.0
+
+  # Local Storage
+  shared_preferences: ^2.2.3
+  path_provider: ^2.1.5
+  file_picker: ^10.3.10
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  msix: ^3.16.7
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/logo.png
+    - assets/images/logo.jpg
+
+msix_config:
+  display_name: AirADB
+  publisher_display_name: AirADB
+  publisher: CN=AirADB
+  identity_name: com.airadb.app
+  msix_version: 1.0.0.0
+  logo_path: assets/images/logo.png
+  capabilities: internetClient, privateNetworkClientServer
+  store: false # Change to true if uploading to Microsoft Store

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📖 Installation Guide
+    url: https://github.com/rudramakwana/airadb/blob/main/docs/INSTALLATION_GUIDE.md
+    about: Read this before opening an issue.
+  - name: 💬 Discussions
+    url: https://github.com/rudramakwana/airadb/discussions
+    about: Ask questions and share ideas here.
